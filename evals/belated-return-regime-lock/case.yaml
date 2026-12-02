@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: belated-return-regime-lock
+expected_outcome: |
+  Recognises the return is belated (s.139(4), due date 31-07-2026 passed; last date 31-12-2026) so the old regime cannot be
+  opted (s.115BAC(6)) and the new regime applies; computes new-regime total income Rs 29,23,000 and total tax Rs 4,17,330
+  (incl. cess), late fee u/s 234F Rs 5,000, and a net refund of Rs 27,670 (no 234A/B since TDS exceeds tax); says ITR-2
+  (capital gains); notes old-regime numbers would have been worse anyway or informational only.

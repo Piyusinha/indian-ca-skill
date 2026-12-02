@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Never commit tax documents or client working folders.
+*.pdf
+clients/
+work/
+*.zip

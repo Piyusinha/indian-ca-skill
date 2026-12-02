@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: fastds-rsu-past-omission
+expected_outcome: |
+  Identifies the gap years (Schedule FA missing for AY 2023-24, 2024-25, 2025-26 = calendar 2022-2024) and recommends
+  FAST-DS 2026 Category 2 (flat Rs 1 lakh, assets acquired from income already taxed, value cap Rs 5 crore) with Form 1
+  before 31 Dec 2026; treats possibly-untaxed dividends separately (Category 1 at 60% or an updated return); explains the
+  email is an advisory not a notice and not to click its links; covers Form 2 -> payment -> Form 3 -> Form 4 immunity;
+  lists documents; does not file anything itself.

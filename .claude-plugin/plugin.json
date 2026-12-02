@@ -1,0 +1,10 @@
+{
+  "name": "indian-ca",
+  "version": "1.0.0",
+  "description": "A senior Indian Chartered Accountant for personal income tax in Claude Code: ITR preparation and review, AIS/26AS reconciliation, RSU/ESPP and Schedule FA, FAST-DS 2026, tax notices. Two independent tax computations, every figure traced to a document. Prepares and drafts; never submits, e-verifies or pays.",
+  "author": { "name": "Piyusinha", "url": "https://github.com/Piyusinha" },
+  "homepage": "https://github.com/Piyusinha/indian-ca-skill",
+  "repository": "https://github.com/Piyusinha/indian-ca-skill",
+  "license": "MIT",
+  "keywords": ["india", "income-tax", "itr", "chartered-accountant", "schedule-fa", "rsu", "ais", "26as", "tax-notice"]
+}

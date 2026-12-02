@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: notice-143-1a-dividend-misclassified
+expected_outcome: |
+  States the deadline as 30 days from the 18-11-2026 issue date (about 18-12-2026), that the 1961 Act governs AY 2026-27,
+  and recommends DISAGREE for variance 1 because the Rs 72,500 was already offered in another Schedule OS row (agreeing
+  would tax it twice), with a drafted per-variance reply pointing to the schedule/row; mentions responding via
+  e-Proceedings and optionally a revised return (fee-free until 31-12-2026) to fix the row and quarterly dividend breakup;
+  does not submit anything itself.

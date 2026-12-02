@@ -1,0 +1,1 @@
+Vendored from https://github.com/karanb192/itr-wala @ c80b5c80f0629d6ec7ef28a04d8732a87196b70d (2026-11-30), MIT. star_invitation.py removed. Do not edit in place; re-vendor to update.
