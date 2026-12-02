@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="t d">
+  <title id="t">indian-ca: a senior Indian Chartered Accountant for your income tax, inside Claude Code</title>
+  <desc id="d">Your tax documents flow into a careful CA that reconciles, computes twice and checks before anything is filed.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1b33"/>
+      <stop offset="1" stop-color="#1c2f57"/>
+    </linearGradient>
+    <linearGradient id="saffron" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9933"/>
+      <stop offset="1" stop-color="#f4b740"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef2f8"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="round"><rect width="1280" height="440" rx="28"/></clipPath>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#round)">
+  <rect width="1280" height="440" fill="url(#bg)"/>
+  <rect width="1280" height="440" fill="url(#dots)"/>
+  <!-- tricolour ribbon -->
+  <rect x="0" y="0" width="1280" height="6" fill="#ff9933"/>
+  <rect x="0" y="6" width="1280" height="3" fill="#ffffff" opacity="0.85"/>
+  <rect x="0" y="9" width="1280" height="4" fill="#138808"/>
+  </g>
+
+  <!-- left: words -->
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="104" fill="#f4b740" font-size="20" font-weight="700" letter-spacing="3">CLAUDE CODE SKILL · INDIA INCOME TAX</text>
+    <text x="70" y="178" fill="#ffffff" font-size="78" font-weight="800" letter-spacing="-1.5">indian-ca</text>
+    <text x="72" y="228" fill="#dbe4f3" font-size="27" font-weight="500">A senior Chartered Accountant for your ITR,</text>
+    <text x="72" y="264" fill="#dbe4f3" font-size="27" font-weight="500">right inside your terminal.</text>
+
+    <!-- chips -->
+    <g font-size="17" font-weight="700">
+      <rect x="72" y="306" width="244" height="44" rx="22" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.22"/>
+      <circle cx="98" cy="328" r="9" fill="#2fbf71"/>
+      <path d="m93.5 328.5 3.2 3.2 6-6.6" fill="none" stroke="#0f1b33" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="334" fill="#ffffff">Tax computed twice</text>
+
+      <rect x="330" y="306" width="250" height="44" rx="22" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.22"/>
+      <circle cx="356" cy="328" r="9" fill="#2fbf71"/>
+      <path d="m351.5 328.5 3.2 3.2 6-6.6" fill="none" stroke="#0f1b33" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="374" y="334" fill="#ffffff">Every ₹ traced to a doc</text>
+
+      <rect x="594" y="306" width="226" height="44" rx="22" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.22"/>
+      <path d="M620 318 l-9 4 v6 c0 6 4 10 9 12 c5-2 9-6 9-12 v-6 z" fill="#f4b740"/>
+      <text x="638" y="334" fill="#ffffff">Never files for you</text>
+    </g>
+    <text x="72" y="392" fill="#9fb0cf" font-size="16">Form 16 · AIS / 26AS · RSU &amp; Schedule FA · FAST-DS 2026 · Notices · Old vs new regime</text>
+  </g>
+
+  <!-- right: documents → CA → verified -->
+  <g transform="translate(860 70)">
+    <!-- doc stack -->
+    <g filter="url(#sh)">
+      <rect x="0" y="40" width="150" height="196" rx="14" fill="#c9d4e6" transform="rotate(-9 75 138)"/>
+      <rect x="0" y="40" width="150" height="196" rx="14" fill="#dfe6f2" transform="rotate(-3 75 138)"/>
+      <rect x="0" y="40" width="150" height="196" rx="14" fill="url(#paper)"/>
+    </g>
+    <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="18" y="74" font-size="15" font-weight="800" fill="#0f1b33">FORM 16</text>
+      <rect x="18" y="86" width="100" height="7" rx="3.5" fill="#cfd8e6"/>
+      <rect x="18" y="102" width="78" height="7" rx="3.5" fill="#cfd8e6"/>
+      <text x="18" y="140" font-size="13" font-weight="700" fill="#5b6b86">Gross salary</text>
+      <text x="18" y="162" font-size="18" font-weight="800" fill="#0f1b33">₹ 24,50,000</text>
+      <rect x="18" y="178" width="114" height="7" rx="3.5" fill="#cfd8e6"/>
+      <rect x="18" y="194" width="92" height="7" rx="3.5" fill="#cfd8e6"/>
+      <text x="18" y="224" font-size="11" font-weight="700" fill="#8a97ad">AIS · 26AS · E*TRADE</text>
+    </g>
+
+    <!-- arrow -->
+    <path d="M172 138 h62" stroke="#f4a03a" stroke-width="5" stroke-linecap="round"/>
+    <path d="m226 126 14 12-14 12" fill="none" stroke="#f4b740" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- verified seal -->
+    <g transform="translate(320 138)" filter="url(#sh)">
+      <circle r="70" fill="#ffffff"/>
+      <circle r="70" fill="none" stroke="url(#saffron)" stroke-width="7"/>
+      <circle r="56" fill="none" stroke="#138808" stroke-width="2" stroke-dasharray="4 6"/>
+      <text y="-12" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="900" fill="#0f1b33">₹</text>
+      <path d="m-24 14 14 14 32-34" fill="none" stroke="#2fbf71" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="320" y="246" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#dbe4f3">Path A = Path B</text>
+    <text x="320" y="268" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#9fb0cf">reconciled · reviewed</text>
+  </g>
+</svg>

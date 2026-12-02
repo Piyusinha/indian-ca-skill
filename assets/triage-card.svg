@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="t d">
+  <title id="t">Example notice triage card for a 143(1)(a) proposed adjustment</title>
+  <desc id="d">Fictional example: a CPC email is checked for authenticity, classified, given a severity and a deadline with the arithmetic, and turned into next steps.</desc>
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0f1b33" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="560" rx="24" fill="#eef2f8"/>
+  <g filter="url(#sh)">
+    <rect x="40" y="36" width="920" height="488" rx="18" fill="#ffffff"/>
+  </g>
+  <rect x="40" y="36" width="920" height="64" rx="18" fill="#0f1b33"/>
+  <rect x="40" y="80" width="920" height="20" fill="#0f1b33"/>
+  <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+    <circle cx="72" cy="68" r="7" fill="#ff5f57"/><circle cx="94" cy="68" r="7" fill="#febc2e"/><circle cx="116" cy="68" r="7" fill="#28c840"/>
+    <text x="146" y="74" font-size="17" font-weight="700" fill="#f4b740">NOTICE TRIAGE</text>
+    <text x="300" y="74" font-size="16" fill="#c9d4e6">— CPC e-mail — received 12-Dec-2026</text>
+    <text x="930" y="74" text-anchor="end" font-size="13" fill="#7d8db0">example · fictional</text>
+
+    <g font-size="17">
+      <text x="72" y="146" fill="#7d8db0">Genuine?</text>
+      <text x="220" y="146" fill="#0f1b33"><tspan fill="#1f9d55" font-weight="700">Yes</tspan> — DIN present, visible under e-Proceedings</text>
+
+      <text x="72" y="186" fill="#7d8db0">What</text>
+      <text x="220" y="186" fill="#0f1b33">s.143(1)(a) proposed adjustment (1961 Act), AY 2026-27</text>
+
+      <text x="72" y="226" fill="#7d8db0">Whose</text>
+      <text x="220" y="226" fill="#0f1b33">A. Sharma, PAN ABCPXXXX4X</text>
+
+      <text x="72" y="266" fill="#7d8db0">Says</text>
+      <text x="220" y="266" fill="#0f1b33">Dividends of ₹18,400 in AIS look missing from Schedule OS</text>
+
+      <text x="72" y="306" fill="#7d8db0">Severity</text>
+      <rect x="216" y="286" width="96" height="30" rx="15" fill="#fff1d6"/>
+      <text x="264" y="306" text-anchor="middle" fill="#a85a00" font-weight="800">ACTION</text>
+
+      <text x="72" y="346" fill="#7d8db0">Deadline</text>
+      <text x="220" y="346" fill="#0f1b33"><tspan font-weight="800">11-Jan-2027</tspan> (30 days left; issue 12-Dec + 30)</text>
+      <text x="220" y="372" fill="#b42318" font-size="15">if missed: the adjustment is made and tax is demanded</text>
+
+      <text x="72" y="418" fill="#7d8db0">Do this</text>
+      <text x="220" y="418" fill="#0f1b33">1. Disagree: already offered in Schedule OS, row 1a(i)</text>
+      <text x="220" y="446" fill="#0f1b33">2. Upload the reply drafted in work/reply-143-1a.md</text>
+      <text x="220" y="474" fill="#0f1b33">3. Keep the acknowledgement PDF</text>
+
+      <text x="72" y="508" fill="#7d8db0" font-size="14">Basis: s.143(1)(a)(vi): income in 26AS/AIS not included in the return</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+  <title id="t">The verification loop: trace, reconcile, compute twice, law check, independent review, sign-off</title>
+  <desc id="d">Six checks every figure passes before indian-ca presents it. A failed check loops back; after two rounds it holds with open items.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#f4a03a"/>
+    </marker>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f1b33" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="520" rx="24" fill="#f6f8fc"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="600" y="58" text-anchor="middle" font-size="28" font-weight="800" fill="#0f1b33">Before any number reaches you, it passes six checks</text>
+    <text x="600" y="90" text-anchor="middle" font-size="17" fill="#5b6b86">A failed check loops back. After two rounds it stops and says HOLD, with the open items, at the top.</text>
+
+    <!-- row of six cards -->
+    <g transform="translate(40 136)">
+      <g filter="url(#sh)">
+        <rect x="0"   y="0" width="170" height="210" rx="18" fill="#fff"/>
+        <rect x="190" y="0" width="170" height="210" rx="18" fill="#fff"/>
+        <rect x="380" y="0" width="170" height="210" rx="18" fill="#fff"/>
+        <rect x="570" y="0" width="170" height="210" rx="18" fill="#fff"/>
+        <rect x="760" y="0" width="170" height="210" rx="18" fill="#fff"/>
+        <rect x="950" y="0" width="170" height="210" rx="18" fill="#0f1b33"/>
+      </g>
+      <g font-size="15" fill="#5b6b86">
+        <!-- 1 -->
+        <circle cx="34" cy="38" r="18" fill="#ffe8cc"/><text x="34" y="44" text-anchor="middle" font-weight="800" fill="#c86b00">1</text>
+        <text x="20" y="92" font-size="20" font-weight="800" fill="#0f1b33">Trace</text>
+        <text x="20" y="120">Every figure maps</text><text x="20" y="140">to a document and</text><text x="20" y="160">field, or is labelled</text><text x="20" y="180">an assumption.</text>
+        <!-- 2 -->
+        <circle cx="224" cy="38" r="18" fill="#ffe8cc"/><text x="224" y="44" text-anchor="middle" font-weight="800" fill="#c86b00">2</text>
+        <text x="210" y="92" font-size="20" font-weight="800" fill="#0f1b33">Reconcile</text>
+        <text x="210" y="120">TDS ≤ 26AS. Salary =</text><text x="210" y="140">Form 16 = AIS. Every</text><text x="210" y="160">AIS line in the return</text><text x="210" y="180">or explained.</text>
+        <!-- 3 -->
+        <circle cx="414" cy="38" r="18" fill="#ffe8cc"/><text x="414" y="44" text-anchor="middle" font-weight="800" fill="#c86b00">3</text>
+        <text x="400" y="92" font-size="20" font-weight="800" fill="#0f1b33">Compute twice</text>
+        <text x="400" y="120">Tested engine (A) and</text><text x="400" y="140">independent check (B)</text><text x="400" y="160">must agree within ₹10,</text><text x="400" y="180">or the gap is explained.</text>
+        <!-- 4 -->
+        <circle cx="604" cy="38" r="18" fill="#ffe8cc"/><text x="604" y="44" text-anchor="middle" font-weight="800" fill="#c86b00">4</text>
+        <text x="590" y="92" font-size="20" font-weight="800" fill="#0f1b33">Law check</text>
+        <text x="590" y="120">Right Act and year,</text><text x="590" y="140">section cited, rates</text><text x="590" y="160">verified for that year</text><text x="590" y="180">or re-checked now.</text>
+        <!-- 5 -->
+        <circle cx="794" cy="38" r="18" fill="#ffe8cc"/><text x="794" y="44" text-anchor="middle" font-weight="800" fill="#c86b00">5</text>
+        <text x="780" y="92" font-size="20" font-weight="800" fill="#0f1b33">Fresh reviewer</text>
+        <text x="780" y="120">Reads the documents</text><text x="780" y="140">cold, as CPC and then</text><text x="780" y="160">as the Assessing</text><text x="780" y="180">Officer.</text>
+        <!-- 6 -->
+        <circle cx="984" cy="38" r="18" fill="#2fbf71"/>
+        <path d="m976 38 6 6 11-12" fill="none" stroke="#0f1b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="970" y="92" font-size="20" font-weight="800" fill="#ffffff">Sign-off</text>
+        <text x="970" y="120" fill="#c9d4e6">Confidence, open</text><text x="970" y="140" fill="#c9d4e6">items and your action</text><text x="970" y="160" fill="#c9d4e6">list: READY, FIX</text><text x="970" y="180" fill="#c9d4e6">or HOLD.</text>
+      </g>
+      <!-- arrows between cards -->
+      <g stroke="#f4a03a" stroke-width="3" fill="none" marker-end="url(#ah)">
+        <path d="M172 105 h14"/><path d="M362 105 h14"/><path d="M552 105 h14"/><path d="M742 105 h14"/><path d="M932 105 h14"/>
+      </g>
+      <!-- loop back -->
+      <path d="M845 214 C 845 290, 85 290, 85 214" fill="none" stroke="#f4a03a" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#ah)"/>
+      <rect x="390" y="262" width="340" height="34" rx="17" fill="#fff4e6" stroke="#f4c27a"/>
+      <text x="560" y="285" text-anchor="middle" font-size="15" font-weight="700" fill="#a85a00">Any check fails → fix and loop (max two rounds)</text>
+    </g>
+
+    <text x="600" y="486" text-anchor="middle" font-size="16" fill="#5b6b86">You still do the three final acts yourself: <tspan font-weight="800" fill="#0f1b33">submit · e-verify · pay</tspan></text>
+  </g>
+</svg>
